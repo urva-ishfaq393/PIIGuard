@@ -1,0 +1,106 @@
+# PIIGuard final test set: 100 messages written by a person outside the project (invented details).
+# Labels added afterwards with the same rules as the dev set:
+#   NAME includes titles (Mr., Mrs., Dr., Haji) but not relation words (bhai, amma, sahib).
+#   ADDRESS = street-level address with its city; a city named on its own is not tagged.
+#   DATE = dates of birth and dates of a named person's appointment, test or vaccination; deadlines and transaction dates are not tagged.
+#   Partial numbers ("card ending 8821"), roll numbers, employee IDs, complaint/token/order numbers and OTPs are not tagged.
+Salam, mera naam [[NAME|Hamza Iqbal]] hai, CNIC [[ID_NUMBER|37405-6612398-1]], plz call [[PHONE|0312 4455661]].
+Dear [[NAME|Mrs. Saima Raza]], your order will be delivered to [[ADDRESS|Flat 7, Block C, Gulshan-e-Iqbal, Karachi]].
+Dear Sir/Madam, I, [[NAME|Nauman Ali]], residing at [[ADDRESS|House 5, Gali 3, Muhalla Rehmanabad, Rawalpindi]], request a duplicate bill.
+Dear [[NAME|Mr. Ali Raza]], your IBAN [[FINANCIAL|PK78UNIL0109000123456789]] has been registered successfully.
+Meeting moved to 4 pm, room 302, bring the Rs. 5,000 fee.
+Plz forward this to [[NAME|Dr. Anum Tariq]], [[EMAIL|anum.tariq@aku.edu]] or call her at [[PHONE|+92 21 3486 4000]].
+Apna address bata do yaar, [[ADDRESS|Flat 6, Askari Apartments, Rawalpindi]] na? Mera naya pata [[ADDRESS|Street 4, Chaklala Scheme 3]] hai.
+Dear [[NAME|Mr. Yasir Mehmood]], your car registration for LEB-4521 is under process, contact [[PHONE|0345-9988112]].
+Dear [[NAME|Mr. Javed Akhtar]], your electricity connection at [[ADDRESS|House 7, Mohalla Ghousia, Multan]] will be disconnected on 20 June.
+Load shedding phir shuru, 3 ghantay se light nahi hai.
+Plot ka address: [[ADDRESS|Plot 45, Street 12, Sector E-11/3, Islamabad]], owner [[NAME|Mr. Munir Hussain]], ph [[PHONE|0321-4455009]].
+Plz email me ur CV on [[EMAIL|hr.dept@techwave.com.pk]], my name is [[NAME|Sadia Perveen]].
+Dear [[NAME|Mr. Arshad Bhatti]], house rent receipt: Rs. 40,000 received for [[ADDRESS|House 12, Phase 2, Hayatabad, Peshawar]].
+Hi, I'm [[NAME|Laiba]], my cnic is [[ID_NUMBER|3740512345678]] and phone is [[PHONE|03211234567]], plz check the status.
+Amma ka CNIC [[ID_NUMBER|35202-9988776-2]] hai, pension form fill karna hai.
+Mujhe apna address likhwana hai: [[ADDRESS|Gali No. 2, Mohalla Dhoke Hassu, Rawalpindi]].
+Mera naam [[NAME|Fiza Gul]] hai, mera address [[ADDRESS|Village Shahdara, Post Office Khas, Tehsil Mardan]] hai.
+Mera IBAN [[FINANCIAL|PK24NBPA0123456789012345]] hai, salary iss mein bhej dein.
+Dear Customer, your credit card ending 8821 has a due amount of Rs. 15,750. Pay by 10 Dec. Account holder: [[NAME|Imtiaz Ahmed]].
+Dear HR, kindly update my bank details: IBAN [[FINANCIAL|PK81MUCB0123456789012345]], name [[NAME|Irfan Shah]].
+Hello [[NAME|Dr. Salman]], my father [[NAME|Mr. Khalid Pervaiz]] (DOB [[DATE|02/02/1955]]) needs an appointment, ph [[PHONE|0300-4455667]].
+Bhai mera number [[PHONE|0321-7788990]] hai, mujhe kal subah call kar lena.
+Hey [[NAME|Mehwish]], pls send the pics on [[EMAIL|mehwish.shah@outlook.com]] or wa me at [[PHONE|0333 1112223]].
+Respected Principal, my son [[NAME|Hamid Khan]], son of [[NAME|Gul Khan]], CNIC [[ID_NUMBER|17301-5566778-3]], needs a leaving certificate.
+Your TCS parcel for [[NAME|Mr. Zeeshan Haider]] will be delivered at [[ADDRESS|Chak 45/GB, Tehsil Jaranwala, Faisalabad]].
+Dear [[NAME|Zubair]] Sahib, your registry for [[ADDRESS|Plot 88, Block D, Bahria Town Lahore]] is ready for collection.
+Bhai plot ka token Rs. 50,000 bhej diya hai, account title [[NAME|Usman Ghani]], IBAN [[FINANCIAL|PK12MEZN0001230104567890]].
+Rent due hai bhai, Rs. 35,000, mera account Alfalah mein hai, [[FINANCIAL|PK90ALFH0012345678901234]].
+Kindly transfer Rs. 12,000 to account number [[FINANCIAL|0123456789012]], Meezan Bank, title [[NAME|Rubina Akhtar]].
+Sale 50% off on all items, hurry up, offer ends Sunday midnight.
+Sir, my father [[NAME|Mr. Rafiq Ullah]] (CNIC [[ID_NUMBER|37405-1122987-3]]) is admitted in ward 4. Please call [[PHONE|0333-6655441]].
+Dear Shopkeeper, mera naam [[NAME|Gulzar Hussain]] hai, bill mein CNIC [[ID_NUMBER|41303-8899776-5]] likh dena.
+Kal ka appointment cancel kar do plz, patient name: [[NAME|Khadija Noor]], mobile [[PHONE|03451239876]].
+Hi, I am [[NAME|Rida Zafar]], studying in NUST H-12 Islamabad, my roll no is 2022-ES-123, email [[EMAIL|rida.zafar@nust.edu.pk]].
+Your appointment is confirmed for tomorrow at 5:30 pm. Please arrive 10 minutes early.
+Flight PK 785 boarding starts at 6:40 pm from Gate 12.
+Bhai Daraz ka parcel [[NAME|Mr. Fahad Mir]] ke naam pe [[ADDRESS|16-A, Model Town, Gujranwala]] bhej do.
+Parcel tracking number TCS-7741209 is out for delivery today.
+Reminder: [[NAME|Mr. Sohail Anwar]], your vaccination is due on [[DATE|18 March]]. Call [[PHONE|0345-6677885]] to confirm.
+Dear Parent, your child [[NAME|Hira Tariq]] (DOB [[DATE|05-09-2012]]) is enrolled in Class 6, Roll No. 142.
+bhai kal 2 baje milte hain, mera office address [[ADDRESS|Plot 15, I-9 Industrial Area, Islamabad]] hai.
+Bhai aaj petrol Rs. 265 per litre ho gaya hai, kya zamana aa gaya.
+Hello, my email is [[EMAIL|bilal_ahmed786@hotmail.com]], please send the invoice there.
+Meri dukaan ka pata hai: [[ADDRESS|Shop 14, Anarkali Bazar, Lahore]]. Contact [[NAME|Haji Saeed]] at [[PHONE|0300 8877665]].
+Please find my details: Name: [[NAME|Zainab Fatima]], CNIC: [[ID_NUMBER|37406-1122334-5]], Phone: [[PHONE|0301 5566778]].
+yar ur number kya hai? mera [[PHONE|0345 6677889]] hai save kr le.
+Dear Customer, your SIM [[PHONE|+92 301 7766554]] will expire in 3 days. Recharge now.
+Dear Customer, your account [[FINANCIAL|PK45HABB0000123400567801]] has been credited with Rs. 25,000 on 12-03-2025.
+Bhai Rs. 20,000 udhaar chahiye, mera account title [[NAME|Danish Iqbal]], IBAN [[FINANCIAL|PK55SCBL0000001234567801]].
+Flight PK 303 from Lahore to Dubai is delayed by 45 minutes.
+Subject: Leave application. I, [[NAME|Omar Farooq]] (Employee ID 4402), request leave from 10 to 14 Feb. Contact: [[PHONE|+92 345 6789012]].
+plzz ye number save kr lo [[PHONE|0321-1122334]] aur CNIC mein naam sahi karwana hai, [[NAME|Mehreen]].
+Father's name: [[NAME|Abdul Rehman]], DOB: [[DATE|12-12-1985]], CNIC: [[ID_NUMBER|3420112345679]].
+Doctor sahab ne kaha hai ke [[NAME|Aamir Shehzad]] ka checkup Monday ko hai, number [[PHONE|0311 2233445]].
+Plz send the report by 5 pm, boss is waiting.
+yaar mera ghar dhoondna ho to [[ADDRESS|Chak 112/RB, near Jamia Masjid, Faisalabad]] aa jana.
+Your NADRA token number 5521 is ready, CNIC holder: [[NAME|Shahid Mahmood]].
+Please transfer the amount to Bank Alfalah, account title [[NAME|Tehmina Khan]], IBAN [[FINANCIAL|PK36ALFH0123456789012345]].
+Bro mujhe ur address bhej, main Karachi aa raha hun, mera number [[PHONE|0312-7788990]] hai.
+Hello, mera email [[EMAIL|hamza.tech@yahoo.com]] hai aur WhatsApp [[PHONE|0301-2233445]] pe msg kar dein.
+Dear Tenant, kindly vacate [[ADDRESS|House 31, Street 14, F-10/3, Islamabad]] by 1st July. Landlord: [[NAME|Mr. Rashid Chaudhry]].
+Your complaint no. 7788 has been registered by [[NAME|Mr. Tahir Mehmood]], contact [[PHONE|0312-3344556]].
+Aaj shaam 7 baje dinner hai, address: [[ADDRESS|14-B, Johar Town, Lahore]]. [[NAME|Zara]] ko bata dena.
+Dear Customer, Rs. 8,500 has been debited from your account ending 4521 on 03-11-2024.
+Nikah ke liye bride ka naam [[NAME|Sidra Bibi]], father [[NAME|Muhammad Aslam]], CNIC [[ID_NUMBER|36302-1234567-8]].
+Please update my CNIC to [[ID_NUMBER|42101-3344556-9]] in your records. Regards, [[NAME|Farhan Siddiqui]].
+Class kal 9 baje hai, assignment submit karna mat bhoolna.
+Plz call me back on [[PHONE|0322-9988776]], urgent hai, [[NAME|Sana Javed]].
+Salam, apartment for rent in [[ADDRESS|Bahria Town Phase 4, Rawalpindi]]. Contact [[NAME|Mr. Adeel]] at [[PHONE|+923215566778]].
+Plz send ur docs to [[EMAIL|ayesha.khan92@gmail.com]] asap, deadline kal hai.
+Reminder: electricity bill due date is 14th, amount Rs. 18,450.
+Your OTP is 482916. Do not share it with anyone.
+Ticket price Lahore to Islamabad bus Rs. 1,800, departure 7:15 am.
+Doctor ne bola hai [[NAME|Mrs. Rukhsana Begum]] ko ward 3 mein shift karein, attendant number [[PHONE|0333-1234009]].
+Kindly deliver the courier to [[NAME|Mr. Waqar Ahmed]], [[ADDRESS|Flat 12, 3rd Floor, Block 7, Gulistan-e-Jauhar, Karachi]].
+Sir, mera naam [[NAME|Kashif Nawaz]] hai, main [[ADDRESS|Mohalla Islamabad, Gali No. 6, Sargodha]] mein rehta hun.
+Dear [[NAME|Mr. Babar Azam Khan]], your electricity meter at [[ADDRESS|House 9, Mohalla Chah Miran, Lahore]] needs inspection.
+Paratha roll aur 2 chai le aana, total Rs. 650 bana hai.
+Salam, main [[NAME|Naeem Abbasi]], mera CNIC [[ID_NUMBER|15602-6677889-1]] hai aur account number [[FINANCIAL|0987654321]] Faysal Bank mein.
+Kindly collect your passport from [[ADDRESS|Block C, Passport Office, Sector H-8, Islamabad]]. Applicant: [[NAME|Naila Parveen]].
+Your order #PK-48213 has been shipped and will arrive in 3 working days.
+Bro mera naya number [[PHONE|+92-333-4455667]] hai, purana band ho gaya.
+Hi [[NAME|Sara]], my DOB is [[DATE|14/08/1998]] pls fill it in the form, and email me at [[EMAIL|sara.malik@yahoo.com]].
+Plz note my new address: [[ADDRESS|Flat 3, Al-Noor Apartments, Saddar, Peshawar]].
+Dear [[NAME|Ms. Aliya Rauf]], your gas bill for [[ADDRESS|House 45, Street 7, Satellite Town, Sargodha]] is Rs. 3,200.
+Meri beti ka B-form number [[ID_NUMBER|61101-4455667-8]] hai, school admission ke liye chahiye.
+Assalam o alaikum, main [[NAME|Tariq Mehmood]] bol raha hun, mera CNIC [[ID_NUMBER|3520212345671]] hai, parcel kab tak aayega?
+Hi [[NAME|Hassan]], share ur whatsapp no. mera [[PHONE|03401234567]] hai.
+Chachu ka address: [[ADDRESS|Chak 10/12-L, Tehsil Burewala, District Vehari]]. Naam: [[NAME|Mushtaq Ahmed]].
+Rent agreement ke liye mera address [[ADDRESS|House 22, Street 9, Sector G-10/2, Islamabad]] likh dein.
+Salam sir, [[NAME|Ali Hassan]] ke naam se booking hai, [[ADDRESS|room 205, Pearl Continental, Lahore]], contact [[PHONE|+92 300 9988776]].
+Bhai tera CNIC number bhej, [[ID_NUMBER|37201-4455667-7]] mera hai tu apna bhej.
+Dear [[NAME|Ms. Nadia Anwar]], please confirm your delivery at [[ADDRESS|House 118, Phase 5, DHA, Lahore]].
+Subject: Job application. Name: [[NAME|Sumbal Ejaz]], DOB [[DATE|09-04-1999]], email [[EMAIL|sumbal.ejaz@gmail.com]], mobile [[PHONE|0345 2345678]].
+Dear Sir, I am writing to complain about a faulty AC. My name is [[NAME|Imran Qureshi]], contact [[PHONE|0333 9876543]], address [[ADDRESS|Flat 4, Block B, Askari 11, Lahore]].
+Your appointment with [[NAME|Dr. Farah Siddiqui]] is confirmed for [[DATE|15 May]] at 6 pm. Patient: [[NAME|Bilal Ahmed]], Ph: [[PHONE|+92 300 1234567]].
+Beta [[NAME|Ahmed Raza]] ka admission test [[DATE|8 Jan]] ko hai, hall no. 3, CNIC of guardian [[ID_NUMBER|37405-6677881-2]].
+Dear Candidate, your interview is on 25 Nov at 11 am. Please carry your CNIC [[ID_NUMBER|61101-2233445-6]] and a copy of your degree.
+Hello, this is [[NAME|Maryam]] from Habib Bank. Your registered mobile [[PHONE|0300-1122334]] has been verified.
+Ma'am, I am [[NAME|Hira Baig]], my flat is [[ADDRESS|9-C, Clifton Block 5, Karachi]]. Please send technician.
